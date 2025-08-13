@@ -1,1 +1,1 @@
-autogen-agentchat~=0.7.2
+autogen-agentchat~=0.4
